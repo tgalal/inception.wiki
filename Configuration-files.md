@@ -1,5 +1,14 @@
 #Configuration format
 
+- [common](#common)
+- [boot](#boot)
+- [recovery](#recovery)
+- [cache](#cache)
+- [update](#update)
+
+
+
+
 ## \_\_extends\_\_
 ## common
 ### tools
