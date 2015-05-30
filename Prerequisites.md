@@ -2,7 +2,7 @@
 
 Inception automates all the manual work that you'd do on a device to set it up, however, you still need to do some homework first. Inception needs to know some information about the target device in order to achieve the best results (and correct ones). You can find most of this information online, or even easier if you have already a rooted version of the device, or at least one that has a custom recovery (cwm/twrp.. etc).
 
-## For generating an update Package
+## For generating an update package
 
 ### update.settings
 
@@ -33,3 +33,67 @@ adb pull /data/data/com.android.providers.settings/databases/settings.db
 sqlite3 settings.db .schema
 sqlite3 settings.db "pragma user_version"
 ```
+
+## For generating Cache IMG
+
+Inception can generate a cache partition img which will contain the following:
+
+- The generated update.zip
+- Instructions for android to install this update once it boots into recovery mode.
+
+You can then flash this IMG to your device in bootloader mode. But to be able to generate this Cache IMG inceptions needs the following info:
+
+```
+{
+    "cache": {
+        "size": SIZE, 
+        "make": true, 
+        "sparsed": true/false
+    }
+}
+```
+At the moment of writing this, I'm unaware of any bootloader that supports a sparsed img except Samsung. Therefoer it's enabled by default in [samsung.common](https://github.com/inception-android/inception_base_samsung_common/blob/master/common.json).
+
+To get the size:
+
+@@TODO 
+
+## For generating Boot IMG
+
+@@TODO
+
+## For generating Recovery IMG
+
+@@TODO
+
+## For installing the update package
+
+@@TODO
+
+The update package inception generates can be installed in variant ways.
+
+### Through recovery
+
+Boot your device into recovery mode and activate installation through ADB sideload from the recovery menu. Then
+ > adb sideload update.zip
+
+Alternatively, place the update.zip on your sdcard and choose "Install update from SD Card"
+
+### Through bootloader
+
+@@TODO
+
+
+## For fully automated update package installation
+
+You can achieve fully automated installation, that is, you unbox a new device, power it on, connect it via usb and run one command on your computer and you're good to go.
+
+For this to work you need to generate:
+
+- Cache [see prerequisites]
+- Recovery [see prerequisites]
+
+@@TODO
+
+
+
