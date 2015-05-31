@@ -1,1 +1,40 @@
-@@TODO
+```
+$ incept bootstrap -h
+
+usage: bootstrap [-h] -b BASE -v VARIANT [-f]
+
+Bootstrap mode cmd
+
+optional arguments:
+  -h, --help            show this help message and exit
+
+Required args:
+  -b BASE, --base BASE
+  -v VARIANT, --variant VARIANT
+
+Optional args:
+  -f, --force
+```
+
+bootstrap action is your entry point to using inception. You start by bootstrapping a configuration -referred to as "variant" - that is based on another configuration, called "base". A variant inherits all properties of its base, and its base inherits all from its own base, and so on. A variant can also bootstrap using another variant as its base. This allows you place common config in 1 parent, and bootstrap several variants based on it. 
+
+#Base
+
+A base name is always in the format A.B, for example:
+ - inception.core
+ - inception.device
+ - samsung.degaswifi
+ - samsung.galaxytab
+
+#Variant
+
+A variant name is always in the format A.B.C:
+ - samsung.degaswifi.home_config
+ - samsung.degaswifi.work_config
+ - samsung.galaxytab.mygalaxytab
+
+Once you bootstrap a variant the following happens:
+- inception downloads the whole config tree and places them by default in "~/.inception/base" folder. 
+- creates a variant configuration you will find in "~/.inception/variants/A/B/C/C.json"
+
+You then edit the JSON configuration file and jump to "[incept make](https://github.com/tgalal/inception/wiki)"
