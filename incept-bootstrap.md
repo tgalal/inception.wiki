@@ -37,4 +37,4 @@ Once you bootstrap a variant the following happens:
 - inception downloads the whole config tree and places them by default in "~/.inception/base" folder. 
 - creates a variant configuration you will find in "~/.inception/variants/A/B/C/C.json"
 
-You then edit the JSON configuration file and jump to "[incept make](https://github.com/tgalal/inception/wiki)"
+You then edit the JSON configuration file and jump to "[incept make](https://github.com/tgalal/inception/wiki/incept-make)"
