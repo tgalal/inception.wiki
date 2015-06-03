@@ -1,7 +1,7 @@
 ```
 incept autoroot --base samsung.degaswifi
 ```
-According to [ChainFire](http://forum.xda-developers.com/member.php?u=631273), [CF-Auto-Root](http://forum.xda-developers.com/showthread.php?t=1980683) creator
+According to [ChainFire](http://forum.xda-developers.com/member.php?u=631273), creator of [CF-Auto-Root](http://forum.xda-developers.com/showthread.php?t=1980683) 
 > CF-Auto-Root is built on an automated system that I am constantly improving that takes a stock recovery image and returns an automated rooting packages. These packages are designed to install and enable SuperSU on your device, so apps can gain root access, and nothing more.
 
 inception's autoroot command does a similar thing. It creates an on the fly a temporary configuration, sets all necessary properties to generate an autoroot package. That is, a package that you can flash using Heimdall or Odin and does the following:
