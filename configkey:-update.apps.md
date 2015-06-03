@@ -9,7 +9,8 @@
             },
             "com.cyanogenmod.trebuchet": {
                 "apk": "sysapps/trebuchet.apk",
-                "system": true
+                "system": true,
+                "patches": ["patches/patch1.diff", "patches/patch2.diff"]
             }
         }
     }
