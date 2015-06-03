@@ -1,5 +1,5 @@
 ```
-incept autoroot -b samsung.degaswifi
+incept autoroot --base samsung.degaswifi
 ```
 According to [ChainFire](http://forum.xda-developers.com/member.php?u=631273), the original [CF-Auto-Root](http://forum.xda-developers.com/showthread.php?t=1980683) creator
 > CF-Auto-Root is built on an automated system that I am constantly improving that takes a stock recovery image and returns an automated rooting packages. These packages are designed to install and enable SuperSU on your device, so apps can gain root access, and nothing more.
@@ -23,6 +23,10 @@ An autoroot package generation needs the following:
     - recovery.stock = "/path/to/stockrecoveryfile.img"
  - SuperSU
     - update.root_method = "supersu"
+ - Setting the cache partition Size
+    - cache.size = 209715200
+
+Ideally a "base" would have all those properties set for you. However, ff the base/variant you are using for autoroot is missing one of those properties, you'll need to [bootstrap a variant](https://github.com/tgalal/inception/wiki/incept-bootstrap) first, set those missing properties, and then use this variant for generating autoroot.
 
 The following is an example of a minimum autoroot config, that the **incept autoroot** command generates and uses:
 ```json
@@ -47,7 +51,8 @@ The following is an example of a minimum autoroot config, that the **incept auto
         "stock": "/path/to/stockrecovery.img"
     },
     "cache": {
-        "__make__": true
+        "__make__": true,
+        "size": 209715200
     },
     "update": {
         "__make__": true,
@@ -70,7 +75,8 @@ The following is an example of a minimum autoroot config, that the **incept auto
         }
     },
     "odin": {
-        "__make__": true
+        "__make__": true,
+        "checksum": true
     }
 }
 ```
