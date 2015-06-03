@@ -21,6 +21,7 @@ An autoroot package generation needs the following:
     - recovery.img = "/path/to/recoveryfile.img"
  - Stock recovery
     - recovery.stock = "/path/to/stockrecoveryfile.img"
+    - recovery.dev = "/dev/block/mmcblkXpY"
  - SuperSU
     - update.root_method = "supersu"
  - Setting the cache partition Size
@@ -48,7 +49,8 @@ The following is an example of a minimum autoroot config, that the **incept auto
     "recovery": {
         "__make__": true,
         "img": "/path/to/recovery.img",
-        "stock": "/path/to/stockrecovery.img"
+        "stock": "/path/to/stockrecovery.img",
+        "dev": "/dev/block/mmcblkXpY"
     },
     "cache": {
         "__make__": true,
