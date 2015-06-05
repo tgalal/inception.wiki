@@ -20,7 +20,7 @@ Most of android's default sqlite settings databases consist of tables that are k
                         "lock_screen_owner_info_enabled": "0"
                     }
                 },
-                "schema": "PRAGMA journal_mode=WAL;PRAGMA foreign_keys=OFF;CREATE TABLE android_metadata (locale TEXT);CREATE TABLE locksettings (_id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT,user INTEGER DEFAULT 0,value TEXT);"
+                "schema": "/path/to/schemafile"
             }
         }
     }
@@ -31,7 +31,7 @@ Most of android's default sqlite settings databases consist of tables that are k
     - **database_name [str]** Some identifier name for the target database
       - **path [str/required]** Path on devices
       - **version[int/required]** Database version, see below how to find it
-      - **schema[str/required]** Database schema, see below how to find it
+      - **schema[str/required]** Path to a text file containing the database schema, see below how to find it
       - **col_key[str/optonal]** Name of the tables' key column, default is "name"
       - **col_val[str/optional]** Name of the tablet's value column, default is "value"
       - **data**
@@ -60,4 +60,4 @@ You can get the database version using the following query:
 ```sql
 pragma user_version
 ```
-Inception can also save you this manual work if you use the "[incept learn](https://github.com/tgalal/inception/wiki/)" action.
+Inception can also save you this manual work if you use the "[incept learn](https://github.com/tgalal/inception/wiki/incept-learn)" action.
