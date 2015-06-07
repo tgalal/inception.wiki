@@ -6,7 +6,7 @@
     }
 }
 ```
-Usually a "recovery.img" property that has a value set as filepath, is found in base configs. When you bootstrap a variant out of this base, and recovery.__make__ = true in the config tree, the img will then be unpacked and placed inside the variants dir. The variant's config will also have recovery.img expanded and looks something like this:
+Usually a "recovery.img" property that has a value set as filepath, is found in base configs. When you bootstrap a variant out of this base, and recovery.\_\_make\_\_ = true in the config tree, the img will then be unpacked and placed inside the variants dir. The variant's config will also have recovery.img expanded and looks something like this:
 
 ```json
 {
