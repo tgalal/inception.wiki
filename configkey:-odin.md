@@ -9,4 +9,4 @@ Generate a tar.md5 package that you can flash to a Samsung device using [Odin](h
 }
 ```
 
-What will eventually go inside the output package depend on what your configuration generates in general (cache, recovery, boot) 
+What will eventually go inside the output package depending on what your configuration generates in general (cache, recovery, boot) 
