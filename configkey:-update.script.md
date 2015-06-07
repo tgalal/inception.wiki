@@ -17,8 +17,8 @@ Inside the update package that inception generates, there is an updatescript tha
 
 - **update**
   - **script**
-    - **pre** [str/optional]: Path to a pre-installation script file, relative to the declaring config.
-    - **post** [str/optional]: Path to a post-installation script file, relative to the declaring config.
+    - **pre** [Array/optional]: Paths to a pre-installation script files, relative to the declaring config.
+    - **post** [Array/optional]: Paths to a post-installation script files, relative to the declaring config.
     - **verbose** [bool/optional]: Show on device screen commands being executed during installation. *Default is true*
     - **progress** [bool/optional]: Show current progress during installation. *Default is true*
     - **header** [str/optional]: Text to print on device screen before installation starts
