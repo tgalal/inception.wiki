@@ -49,7 +49,7 @@ You can then flash this IMG to your device. To able to generate this Cache img, 
 {
     "cache": {
         "size": cache_partition_size, 
-        "make": true, 
+        "__make__": true, 
         "sparsed": true/false
     }
 }
