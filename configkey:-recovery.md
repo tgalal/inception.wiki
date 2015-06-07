@@ -37,5 +37,5 @@ Usually recovery.img would point to a custom recovery img like cwm,philz, twrp o
 
 However in some cases you might not want to keep that custom insecure recovery after installing the update package. Inception can make this for your as well, you just need change your config to:
 - Set "recovery.stock" to point to the device's stock recovery img if not set already.
-- Set "update.restore_stock:true" 
+- Set "update.restore_stock_recovery:true" 
 
