@@ -24,4 +24,4 @@ Inside the update package that inception generates, there is an updatescript tha
     - **header** [str/optional]: Text to print on device screen before installation starts
     - **footer** [str/optional]: Text to print on device screen after installation finishes
     - **wait** [int/optional]: Time in seconds to wait before exiting, after installation has finished. *Default is 0*
-    - **format_data**: [bool/optional] Format data partition. *Default is true*
+    - **format_data**: [bool/optional] Format data partition.
