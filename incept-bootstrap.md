@@ -1,19 +1,24 @@
 ```
 $ incept bootstrap -h
 
-usage: bootstrap [-h] -b BASE -v VARIANT [-f]
+usage: bootstrap [-h] -b BASE -v VARIANT [--learn-settings] [-f]
 
-Bootstrap mode cmd
+Bootstrap a variant config, based on an existing base config, or based on
+another variant config
 
 optional arguments:
   -h, --help            show this help message and exit
 
 Required args:
-  -b BASE, --base BASE
+  -b BASE, --base BASE  base config code to use, in the format A.B
   -v VARIANT, --variant VARIANT
+                        variant config code to use, in the format A.B.C
 
 Optional args:
-  -f, --force
+  --learn-settings      Learn settings from a connected device, and set in the
+                        bootstrapped config file
+  -f, --force           Overwrite an existing variant bootstrap directory if
+                        exists
 ```
 
 bootstrap action is your entry point to using inception. You start by bootstrapping a configuration -referred to as "variant" - that is based on another configuration, called "base". A variant inherits all properties of its base, and its base inherits all from its own base, and so on. A variant can also bootstrap using another variant as its base. This allows you place common config in 1 parent, and bootstrap several variants based on it. 
