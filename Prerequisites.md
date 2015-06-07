@@ -107,10 +107,9 @@ You can achieve fully automated installation, that is, you unbox a new device, p
 
 For this to work you need to generate:
 
-- Cache [see prerequisites]
-- Recovery [see prerequisites]
+- [Cache](https://github.com/tgalal/inception/wiki/configkey:-cache) [[see prerequisites](https://github.com/tgalal/inception/wiki/Prerequisites#for-generating-cache-img)]
+- [Recovery](https://github.com/tgalal/inception/wiki/configkey:-recovery) [see prerequisites]
 
 @@TODO
-
 
 
