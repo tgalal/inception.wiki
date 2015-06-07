@@ -3,7 +3,8 @@
     "cache": {
         "restore_stock_recovery": true,
         "sparsed": true,
-        "size": 209715200
+        "size": 209715200,
+        "out": "cache.img"
     }
 }
 ```
