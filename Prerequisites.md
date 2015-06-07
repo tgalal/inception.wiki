@@ -34,6 +34,8 @@ sqlite3 settings.db .schema
 sqlite3 settings.db "pragma user_version"
 ```
 
+An even easier method is through using [incept learn](https://github.com/tgalal/inception/wiki/incept-learn)
+
 ## For generating Cache IMG
 
 Inception can generate a cache partition img which will contain the following:
@@ -41,36 +43,28 @@ Inception can generate a cache partition img which will contain the following:
 - The generated update.zip
 - Instructions for android to install this update once it boots into recovery mode.
 
-You can then flash this IMG to your device in bootloader mode. But to be able to generate this Cache IMG inceptions needs the following info:
+You can then flash this IMG to your device. To able to generate this Cache img, inceptions needs the following info:
 
 ```
 {
     "cache": {
-        "size": SIZE, 
+        "size": cache_partition_size, 
         "make": true, 
         "sparsed": true/false
     }
 }
 ```
-At the moment of writing this, I'm unaware of any bootloader that supports a sparsed img except Samsung. Therefoer it's enabled by default in [samsung.common](https://github.com/inception-android/inception_base_samsung_common/blob/master/common.json).
+At the moment of writing this, I'm unaware of any bootloader that supports a sparsed img except Samsung. Therefore it's enabled by default in [samsung.common](https://github.com/inception-android/inception_base_samsung_common/blob/master/common.json).
 
 To get the size:
 
 @@TODO 
 
-## For generating Boot IMG
-
-@@TODO
-
-## For generating Recovery IMG
-
-@@TODO
-
 ## For installing the update package
 
-@@TODO
+An OTA update package is installed in recovery mode. However, stock recovery will not accept an update package that was not signed by the platform keys. Therefore, a custom recovery must be used.
 
-The update package inception generates can be installed in variant ways.
+The update package inception generates can be installed in several ways.
 
 ### Through recovery
 
@@ -81,7 +75,30 @@ Alternatively, place the update.zip on your sdcard and choose "Install update fr
 
 ### Through bootloader
 
+#### Samsung Devices
+
+Use [Heimdall](http://glassechidna.com.au/heimdall/) or Odin
+
+#### Fastboot Devices
+
 @@TODO
+
+#### Rockchip Devices
+
+@@TODO
+
+
+To have inception generate odin packages, set update.odin.__make__ to true:
+
+```json
+{
+    "update": {
+        "odin": {
+            "__make__": true
+        }
+    }
+}
+``` 
 
 
 ## For fully automated update package installation
