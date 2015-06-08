@@ -1,6 +1,5 @@
 ```
 $ incept bootstrap -h
-
 usage: bootstrap [-h] -b BASE -v VARIANT [--learn-settings] [-f]
 
 Bootstrap a variant config, based on an existing base config, or based on
