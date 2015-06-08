@@ -3,3 +3,4 @@
  - **[incept learn](https://github.com/tgalal/inception/wiki/incept-learn)**
  - **[incept plant](https://github.com/tgalal/inception/wiki/incept-plant)**
  - **[incept autoroot](https://github.com/tgalal/inception/wiki/incept-autoroot)**
+ - **[incept sync](https://github.com/tgalal/inception/wiki/sources.json)**
