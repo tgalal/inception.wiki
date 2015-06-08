@@ -1,6 +1,5 @@
 ```
 $ incept learn
-
 usage: learn [-h] -v VARIANT
 
 Analyzes settings from a connected device via USB, and outputs only the diff
