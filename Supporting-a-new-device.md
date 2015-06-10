@@ -12,13 +12,13 @@ If there is already a base config for the device's model, for example samsung.co
 
 If you have access to a physical device with a custom recovery installed, you can tell inception to automatically fetch most of the necessary configuration options from the device. Connect the device via USB in recovery mode and running the following:
 
-> incept bootstrap -b inception.device -v mydevice --learn-settings --learn-props --learn-imgs --learn-partitions
+> incept bootstrap --base inception.device --variant mydevice --learn-settings --learn-props --learn-imgs --learn-partitions
 
 If all went fine,  then you can directly skip to step 5
 
 ## Without physical device/ without custom recovery
 
-> incept bootstrap -b inception.device -v mydevice
+> incept bootstrap --base inception.device --variant mydevice
 
 # 3- Find some device info
 
@@ -50,5 +50,5 @@ If you are able to find the stock recovery img somewhere, it would be also a nic
 
 # 5- Test
 
-> incept make -v inception.device.mydevice
+> incept make --variant inception.device.mydevice
 
