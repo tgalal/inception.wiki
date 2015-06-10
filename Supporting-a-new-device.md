@@ -12,13 +12,17 @@ If there is already a base config for the device's model, for example samsung.co
 
 If you have access to a physical device with a custom recovery installed, you can tell inception to automatically fetch all necessary configuration options from the device. Connect the device via USB in recovery mode and running the following:
 
-> incept bootstrap --base inception.device --variant mydevice --learn-settings --learn-props --learn-imgs --learn-partitions
+```
+incept bootstrap --base inception.device --variant mydevice --learn-settings --learn-props --learn-imgs --learn-partitions
+```
 
 If all went fine, then you are basically done and can skip directly to [step 5](https://github.com/tgalal/inception/wiki/Supporting-a-new-device#5--test)
 
 ## Without physical device/ without custom recovery
 
-> incept bootstrap --base inception.device --variant mydevice
+```
+incept bootstrap --base inception.device --variant mydevice
+```
 
 # 3- Find some device info
 
@@ -50,5 +54,36 @@ If you are able to find the stock recovery img somewhere, it would be also a nic
 
 # 5- Test
 
-> incept make --variant inception.device.mydevice
+## Make
+
+Make the new config an make sure all looks good
+
+```
+incept make --variant inception.device.mydevice
+```
+
+## Bootstrap variants out of it
+
+```
+incept bootstrap --base inception.device.mydevice --variant homeconfig
+inception make --variant inception.device.homeconfig
+```
+
+# 6- Convert to a base config
+
+Converting a variant config to a base config is done by simply moving the config directory to the base directory, by default at "~/.inception/base", under exactly 1 parent.
+
+For example the above config dir should move from
+
+> ~/.inception/variants/inception/device/mydevice
+
+to
+
+> ~/.inception/base/someparent/mydevice
+
+and then you bootstrap new variants out of it via
+
+```
+incept bootstrap --base someparent.mydevice --variant new_variant
+```
 
