@@ -16,7 +16,7 @@ If you have access to a physical device with a custom recovery installed, you ca
 incept bootstrap --base inception.device --variant mydevice --learn-settings --learn-props --learn-imgs --learn-partitions
 ```
 
-If all went fine, then you are basically done and can skip directly to [step 5](https://github.com/tgalal/inception/wiki/Supporting-a-new-device#5--test)
+If all went fine, then you are basically done and can skip directly to [step 5](https://github.com/tgalal/inception/wiki/Support-a-new-device#5--test)
 
 ## Without physical device/ without custom recovery
 
