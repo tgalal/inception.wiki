@@ -20,4 +20,4 @@ Optional opts:
                         generated update package
 ```
 
-This compiles your config and generates output in ~/.inception/out/A/B/C/
+This compiles your config and generates output in ~/.inception/out/A/B/C/ by running [Makers](https://github.com/tgalal/inception/wiki/Makers) relevant to your config
