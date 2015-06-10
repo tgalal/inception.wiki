@@ -1,6 +1,7 @@
 ```
 $ incept bootstrap -h
-usage: bootstrap [-h] -b BASE -v VARIANT [--learn-settings] [-f]
+usage: bootstrap [-h] -b BASE -v VARIANT [--learn-settings] [--learn-props]
+                 [--learn-partitions] [--learn-imgs] [-f]
 
 Bootstrap a variant config, based on an existing base config, or based on
 another variant config
@@ -16,6 +17,12 @@ Required args:
 Optional args:
   --learn-settings      Learn settings from a connected device, and set in the
                         bootstrapped config file
+  --learn-props         Learn update.property from a connected device, and set
+                        in the bootstrapped config file
+  --learn-partitions    Learn information about partitions on device, and set
+                        in the bootstrapped config file
+  --learn-imgs          Pull recovery and boot img from the device, and set in
+                        the bootstrapped config file
   -f, --force           Overwrite an existing variant bootstrap directory if
                         exists
 ```
