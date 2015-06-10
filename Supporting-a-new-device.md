@@ -10,11 +10,11 @@ If there is already a base config for the device's model, for example samsung.co
 
 ## With custom recovery installed
 
-If you have access to a physical device with a custom recovery installed, you can tell inception to automatically fetch most of the necessary configuration options from the device. Connect the device via USB in recovery mode and running the following:
+If you have access to a physical device with a custom recovery installed, you can tell inception to automatically fetch all necessary configuration options from the device. Connect the device via USB in recovery mode and running the following:
 
 > incept bootstrap --base inception.device --variant mydevice --learn-settings --learn-props --learn-imgs --learn-partitions
 
-If all went fine,  then you can directly skip to step 5
+If all went fine, then you are basically done and can skip directly to [step 5](https://github.com/tgalal/inception/wiki/Supporting-a-new-device#5--test)
 
 ## Without physical device/ without custom recovery
 
