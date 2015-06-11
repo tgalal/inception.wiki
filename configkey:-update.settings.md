@@ -60,4 +60,6 @@ You can get the database version using the following query:
 ```sql
 pragma user_version
 ```
+
+## [incept learn](https://github.com/tgalal/inception/wiki/incept-learn)
 Inception can also save you this manual work if you use the "[incept learn](https://github.com/tgalal/inception/wiki/incept-learn)" action.
