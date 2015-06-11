@@ -1,6 +1,6 @@
 ## How to add a new device
 
-See [Support a new device](https://github.com/tgalal/inception/wiki/Support-a-new-device)
+See [Support any device](https://github.com/tgalal/inception/wiki/Support-any-device)
 
 ## How to set device's the timezone
 
