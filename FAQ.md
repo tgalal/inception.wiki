@@ -1,3 +1,56 @@
-## How do I set the timezone
-## What do config names mean
-## How can sign the update package
+## How to add a new device
+
+See [Support a new device](https://github.com/tgalal/inception/wiki/Support-a-new-device)
+
+## How to set device's the timezone
+
+Timezone is stored in "/data/property/persist.sys.timezone", therefore to generate this file add the following to your configuration.
+```json
+{
+    "update": {
+        "property": {
+            "sys": {
+                "timezone": "Europe/Berlin"
+            }
+        }
+    }
+}
+```
+
+See [list of possible timezone values](https://www.vmware.com/support/developer/vc-sdk/visdk400pubs/ReferenceGuide/timezone.html).
+
+
+## How to sign the update package
+
+To sign an update package you first need to define your signing keys, and then reference them in "update". For example, this defines signing keys named release, and then tell "update" to use those keys:
+
+```json
+{
+    "common": {
+        "signapk": {
+            "keys": {
+                "release": {
+                    "private": "keys/release.pk8",
+                    "public": "keys/release.x509.pem"
+                }
+            }
+        }
+    },
+    "update": {
+        "keys": "release"
+    }
+}
+```
+
+## How to restore stock recovery
+
+```json
+{
+    "recovery": {
+        "stock": "imgs/stock_recovery.img"
+    },
+    "update": {
+        "restore_stock_recovery": true
+    }
+}
+```
