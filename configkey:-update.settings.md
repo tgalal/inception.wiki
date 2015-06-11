@@ -31,7 +31,7 @@ Most of android's default sqlite settings databases consist of tables that are k
     - **database_name [str]** Some identifier name for the target database
       - **path [str/required]** Path on devices
       - **version[int/required]** Database version, see below how to find it
-      - **schema[str/required]** Path to a text file containing the database schema, see below how to find it
+      - **schema[str/required]** Path to a text file containing the database schema, or just the actual schema content. See below how to find it
       - **col_key[str/optonal]** Name of the tables' key column, default is "name"
       - **col_val[str/optional]** Name of the tablet's value column, default is "value"
       - **data**
