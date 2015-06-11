@@ -54,3 +54,19 @@ To sign an update package you first need to define your signing keys, and then r
     }
 }
 ```
+
+## How to enable/disable USB debugging
+
+```json
+{
+    "update": {
+        "property": {
+            "sys": {
+                "usb": {
+                    "config": "mtp,adb"
+                }
+            }
+        }
+    }
+}
+```
