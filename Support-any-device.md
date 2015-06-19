@@ -42,12 +42,12 @@ Create a new directory called imgs beside your bootstrapped mydevice.json file, 
 }
 ```
 
-If the recovery is a stock recovery, then also set recovery.stock, allows you/others create an [autoroot package](https://github.com/tgalal/inception/wiki/incept-autoroot), or to just have the option to [restore stock recovery](https://github.com/tgalal/inception/wiki/configkey:-recovery#stock-recovery) after installation.
+If the recovery is a stock recovery or if you also have a stock recovery img, then also set recovery.stock, allows you/others create an [autoroot package](https://github.com/tgalal/inception/wiki/incept-autoroot), or to just have the option to [restore stock recovery](https://github.com/tgalal/inception/wiki/configkey:-recovery#stock-recovery) after installation.
 
 ```json
 {
     "recovery": {
-        "img": "imgs/custom_recovery.img",
+        "img": "imgs/recovery.img",
         "stock": "imgs/stock_recovery.img"
     }
 }
