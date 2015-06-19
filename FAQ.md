@@ -26,8 +26,8 @@ To sign an update package you first need to define your signing keys, and then r
 
 ```json
 {
-    "common": {
-        "signapk": {
+    "__config__": {
+        "host": {
             "keys": {
                 "release": {
                     "private": "keys/release.pk8",
