@@ -7,7 +7,7 @@
 }
 ```
 
-Inception uses this config to generate a cache.img file that contains the OTA update package, and instructions for android to install the update once it boots into recovery mode [[see prerequisites for installing update pkg](https://github.com/tgalal/inception/wiki/Prerequisites#for-installing-the-update-package)]. To be able to generate the cache partition though, inception needs to know the path to **make_ext4s** binary by setting "__config__.target.bin.make_ext4fs.arch.[your_arch]" to path of the binary.
+Inception uses this config to generate a cache.img file that contains the OTA update package, and instructions for android to install the update once it boots into recovery mode [[see prerequisites for installing update pkg](https://github.com/tgalal/inception/wiki/Prerequisites#for-installing-the-update-package)]. To be able to generate the cache partition though, inception needs to know the path to **make_ext4s** binary by setting "\_\_config\_\_.target.bin.make_ext4fs.arch.[your_arch]" to path of the binary.
 
 - **update**
   - **cache**
