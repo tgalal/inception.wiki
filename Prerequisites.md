@@ -62,7 +62,7 @@ To get the size:
 
 ## For installing the update package
 
-An OTA update package is installed in recovery mode. However, stock recovery will not accept an update package that was not signed by the platform keys. Therefore, a custom recovery must be used.
+An OTA update package is installed in recovery mode. However, stock recovery will not accept an update package that was not signed by the platform keys. Therefore, a custom recovery, or the recovery that inception generates, must be used.
 
 The update package inception generates can be installed in several ways.
 
