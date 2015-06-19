@@ -33,9 +33,8 @@ This allows you to customize the kernel and ramdisk directly inside the variant'
 
 ## Stock Recovery
 
-Usually recovery.img would point to a custom recovery img like cwm,philz, twrp or others. You'd need a custom recovery for example if you don't have authorized signing keys for the update package, and so the stock recovery won't install it (See prerequisites for [Installing update package](https://github.com/tgalal/inception/wiki/Prerequisites#for-installing-the-update-package), and [Fully automated update package installation](https://github.com/tgalal/inception/wiki/Prerequisites#for-fully-automated-update-package-installation).
+If you'd like to restore a stock recovery after installing your update on a device:
 
-However in some cases you might not want to keep that custom insecure recovery after installing the update package. Inception can make this for your as well, you just need change your config to:
 - Set "recovery.stock" to point to the device's stock recovery img if not set already.
 - Set "update.restore_stock_recovery:true" 
 
