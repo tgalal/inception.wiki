@@ -1,6 +1,6 @@
 ```
 $ incept autoroot -h
-usage: autoroot [-h] (-b BASE | -v VARIANT) [-o OUTPUT]
+usage: autoroot [-h] (-b BASE | -v VARIANT) [-o OUTPUT] [--no-recovery]
 
 Creates Inception Auto-Root package that you can flash to your device. An
 Inception Auto-Root package will install root and supersu on your device, and
@@ -17,6 +17,7 @@ Required args:
 Optional args:
   -o OUTPUT, --output OUTPUT
                         Override default output path
+  --no-recovery         Don't make recovery
 
 
 $ incept autoroot --base samsung.degaswifi
