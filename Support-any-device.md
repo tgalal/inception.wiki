@@ -16,7 +16,7 @@ If you have access to a physical device that is already rooted, or has a custom 
 incept bootstrap --base inception.device --variant mydevice --learn-settings --learn-props --learn-imgs --learn-partitions
 ```
 
-If all went fine, then you are basically done and can skip directly to [step 5](https://github.com/tgalal/inception/wiki/Support-a-new-device#5--test)
+If all went fine, then you are basically done and can skip directly to [step 5](https://github.com/tgalal/inception/wiki/Support-any-device#5--test)
 
 ## Otherwise:
 
