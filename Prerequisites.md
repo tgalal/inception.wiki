@@ -1,6 +1,21 @@
 # Prerequisites
 
-Inception automates all the manual work that you'd do on a device to set it up, however, you still need to do some homework first. Inception needs to know some information about the target device in order to achieve the best results (and correct ones). You can find most of this information online, or even easier if you have already a rooted version of the device, or at least one that has a custom recovery (cwm/twrp.. etc).
+Inception automates all the manual work that you'd do on a device to set it up, however, you still need to do some homework first. Inception needs to know some information about the target device in order to achieve the best results (and correct ones). You can find most of this information online, or even easier:
+
+----
+# The automated way
+
+If you have a rooted device or if your device runs a custom recovery, use **incept learn** or **incept bootstrap** to retrieve almost all the required information
+
+```
+incept learn -v inception.device.mydevice
+```
+```
+incept bootstrap --base inception.device --variant mydevice --learn-settings --learn-props --learn-imgs --learn-partitions
+```
+if not, then continue reading...
+
+----
 
 ## For generating an update package
 
@@ -47,8 +62,16 @@ You can then flash this IMG to your device. To able to generate this Cache img, 
 
 ```
 {
+    "__config__": {
+        "target": {
+             "mounts": {
+                 "cache": {
+                     "size": cache_partition_size
+                 }
+            }
+        }
+    },
     "cache": {
-        "size": cache_partition_size, 
         "__make__": true, 
         "sparsed": true/false
     }
@@ -62,7 +85,7 @@ To get the size:
 
 ## For installing the update package
 
-An OTA update package is installed in recovery mode. However, stock recovery will not accept an update package that was not signed by the platform keys. Therefore, a custom recovery, or the recovery that inception generates, must be used.
+An OTA update package is installed in recovery mode. However, stock recovery will not accept an update package that was not signed by the platform keys. Therefore, a custom recovery, or the recovery that inception generates, must be used
 
 The update package inception generates can be installed in several ways.
 
@@ -111,5 +134,3 @@ For this to work you need to generate:
 - [Recovery](https://github.com/tgalal/inception/wiki/configkey:-recovery) [see prerequisites]
 
 @@TODO
-
-
