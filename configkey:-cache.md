@@ -1,9 +1,7 @@
 ```json
 {
     "cache": {
-        "restore_stock_recovery": true,
         "sparsed": true,
-        "size": 209715200,
         "out": "cache.img"
     }
 }
@@ -13,7 +11,6 @@ Inception uses this config to generate a cache.img file that contains the OTA up
 
 - **update**
   - **cache**
-    - **restore_stock_recovery**[bool/optional] Restore stock recovery after installing the update, requires setting "recovery.stock"
     - **sparsed**[bool/required] Whether the generated ext4s img should be sparsed or not. The value here depends on how you are going to write the img to your device. Usually true for samsung device that are to be flashed in download mode. Default value is **false** for non samsung devices
-    - **size**[int/required] Size in bytes of the cache partition on target device
+    - **out**[str/optional] override default output file name
     
