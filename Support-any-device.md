@@ -1,8 +1,8 @@
 If there isn't a base config yet for a device that you have, you can create a base config yourself in simple steps
 
-# 1- Find a custom recovery
+# 1- Find a compatible recovery img file
 
-A custom recovery is necessary for [installing the OTA update package](https://github.com/tgalal/inception/wiki/Prerequisites#for-installing-the-update-package) inception generates for a device. Therefore it is preferred that your new config should ship with it already. A quick googling for  "twrp your_device_model" or "cwm your_device_model" or "philz your_device_model" will return promising results most of the time.
+Stock recovery, or a custom one would do. Inception modifies the supplied recovery img and injects public keys that match the ones it used to sign the update package. Otherwise your device won't accept the update package.
 
 # 2- Bootstrap your new config as a variant
 
@@ -10,7 +10,7 @@ If there is already a base config for the device's model, for example samsung.co
 
 ## With custom recovery installed
 
-If you have access to a physical device with a custom recovery installed, you can tell inception to automatically fetch all necessary configuration options from the device. Connect the device via USB in recovery mode and running the following:
+If you have access to a physical device that is already rooted, or has a custom recovery installed, you can tell inception to automatically fetch all necessary configuration options from the device. Connect the device via USB in recovery mode and running the following:
 
 ```
 incept bootstrap --base inception.device --variant mydevice --learn-settings --learn-props --learn-imgs --learn-partitions
@@ -18,7 +18,7 @@ incept bootstrap --base inception.device --variant mydevice --learn-settings --l
 
 If all went fine, then you are basically done and can skip directly to [step 5](https://github.com/tgalal/inception/wiki/Support-a-new-device#5--test)
 
-## Without physical device/ without custom recovery
+## Otherwise:
 
 ```
 incept bootstrap --base inception.device --variant mydevice
@@ -31,17 +31,18 @@ Inception needs to learn some information about the target device to be able to 
 - [See prerequisites for generating an Update Package](https://github.com/tgalal/inception/wiki/Prerequisites#for-generating-an-update-package)
 - [See prerequisites for generating a Cache image](https://github.com/tgalal/inception/wiki/Prerequisites#for-generating-cache-img)
 
-# 4- Configuring the custom recovery
+# 4- Configuring the recovery img
 
-Create a new directory called imgs beside your bootstrapped mydevice.json file, and save the custom_recovery.img file inside. Update mydevice.json with this:
+Create a new directory called imgs beside your bootstrapped mydevice.json file, and save the recovery.img file inside. Update mydevice.json with this:
 ```json
 {
     "recovery": {
-        "img": "imgs/custom_recovery.img"
+        "img": "imgs/recovery.img"
     }
 }
 ```
-If you are able to find the stock recovery img somewhere, it would be also a nice addition to your config, allows you/others create an [autoroot package](https://github.com/tgalal/inception/wiki/incept-autoroot), or to just have the option to [restore stock recovery](https://github.com/tgalal/inception/wiki/configkey:-recovery#stock-recovery) after installation. For example.
+
+If the recovery is a stock recovery, then also set recovery.stock, allows you/others create an [autoroot package](https://github.com/tgalal/inception/wiki/incept-autoroot), or to just have the option to [restore stock recovery](https://github.com/tgalal/inception/wiki/configkey:-recovery#stock-recovery) after installation.
 
 ```json
 {
