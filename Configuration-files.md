@@ -1,6 +1,6 @@
 An inception config is a JSON file that has the following keys
 
-- [common](https://github.com/tgalal/inception/wiki/configkey:-common)
+- [\_\_config\_\_](https://github.com/tgalal/inception/wiki/configkey:-__config__)
 - [boot](https://github.com/tgalal/inception/wiki/configkey:-boot)
 - [recovery](https://github.com/tgalal/inception/wiki/configkey:-recovery)
 - [cache](https://github.com/tgalal/inception/wiki/configkey:-cache)
@@ -16,13 +16,13 @@ An inception config is a JSON file that has the following keys
 
 # Makeables
 
-Except for "common" and "device" keys, each outermost key (boot, recovery, cache, update, odin) has a dedicated "[maker](https://github.com/tgalal/inception/wiki/Makers)" that generates an output out of this key's data and are called "Makeables"
+Each outermost normal key (boot, recovery, cache, update, odin) has a dedicated "[maker](https://github.com/tgalal/inception/wiki/Makers)" that generates an output out of this key's data and are called "Makeables"
 
 # Special property names
 
 ## \_\_extends\_\_
 
-A configuration can extend another one by setting value of "__extend__" to code name of its parent. When a config B extends config A, it inherits **and extends** all its properties by default. That is, a child's arrays will be **merged** with its parent's array, and its objects (key-val pairs) are merged with its parents: 
+A configuration can extend another one by setting value of "\_\_extends\_\_" to code name of its parent. When a config B extends config A, it inherits **and extends** all its properties by default. That is, a child's arrays will be **merged** with its parent's array, and its objects (key-val pairs) are merged with its parents: 
 
 config_a.json:
 ```json
