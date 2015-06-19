@@ -7,19 +7,22 @@ To indicate in your config that you want your device rooted, you have to set the
 }
 ```
 
-where root methods are found under common.root.methods, at the moment supersu is only supported and has the following propertes:
+where root methods are found under \_\_config\_\_.target.root.methods, at the moment supersu is only supported and has the following properties:
 
 ```json
 {
-    "common": {
-        "root" : {
-            "methods": {
-                 "supersu": {
-                      "path": "path/to/supersu.zip",
-                      "include_archs": [],
-                      "include_apk": true
-                  }
-             }
+    "__config__": {
+        "target": {
+            "root" : {
+                "methods": {
+                     "supersu": {
+                          "path": "path/to/supersu.zip",
+                          "include_archs": [],
+                          "include_apk": true
+                      }
+                 }
+            }
+        }
     }
 }
 ```
