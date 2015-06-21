@@ -62,15 +62,6 @@ You can then flash this IMG to your device. To able to generate this Cache img, 
 
 ```
 {
-    "__config__": {
-        "target": {
-             "mounts": {
-                 "cache": {
-                     "size": cache_partition_size
-                 }
-            }
-        }
-    },
     "cache": {
         "__make__": true, 
         "sparsed": true/false
