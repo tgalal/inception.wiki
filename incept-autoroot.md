@@ -44,7 +44,6 @@ An autoroot package generation needs the following:
  - SuperSU
     - update.root_method = "supersu"
  - Cache properties
-    - \_\_config\_\_.target.mount.cache.size = 209715200
     - cache.sparsed = true/false
 
 Ideally a "base" would have all those properties set for you. However, if the base/variant you are using for autoroot is missing one of those properties, you'll need to [bootstrap a variant](https://github.com/tgalal/inception/wiki/incept-bootstrap) first, set those missing properties, and then use this variant for generating autoroot.
